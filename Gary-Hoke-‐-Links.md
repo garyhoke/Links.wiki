@@ -31,7 +31,7 @@ Gary Hoke - Links
 [https://localwiki.org/Users/garyhoke](https://localwiki.org/Users/garyhoke)<br>
 [https://www.quora.com/profile/Gary-Hoke](https://www.quora.com/profile/Gary-Hoke)<br>
 [https://www.facebook.com/garyhoke](https://www.facebook.com/garyhoke)<br>
-[https://ncpmi.org/events/events-calendar/communities-of-practice/higher-education-committee/higher-education-cop-july-15-2020-microsoft-teams-for-[project-managers](https://ncpmi.org/events/events-calendar/communities-of-practice/higher-education-committee/higher-education-cop-july-15-2020-microsoft-teams-for-[project-managers)<br>
+[https://ncpmi.org/events/events-calendar/communities-of-practice/higher-education-committee/higher-education-cop-july-15-2020-microsoft-teams-for-project-managers](https://ncpmi.org/events/events-calendar/communities-of-practice/higher-education-committee/higher-education-cop-july-15-2020-microsoft-teams-for-[project-managers)<br>
 [https://www.pinterest.com/garyhoke/](https://www.pinterest.com/garyhoke/)<br>
 [https://www.instagram.com/garyhoke/](https://www.instagram.com/garyhoke/)<br>
 [https://www.herox.com/crowdsourcing-community/garyhoke-6874](https://www.herox.com/crowdsourcing-community/garyhoke-6874)<br>
