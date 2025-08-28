@@ -1,14 +1,14 @@
 Gary Hoke - Links
 
-[http://www.garyhoke.com](http://www.garyhoke.com)
-[https://linktr.ee/garyhoke](https://linktr.ee/garyhoke)
-[https://www.linkedin.com/in/garyhoke/](https://www.linkedin.com/in/garyhoke/)
-[https://x.com/garyhoke](https://x.com/garyhoke)
-[https://github.com/garyhoke/CV/wiki/Gary-Hoke-CV](https://github.com/garyhoke/CV/wiki/Gary-Hoke-CV)
-[https://community.pmi.org/profile/garyhoke](https://community.pmi.org/profile/garyhoke)
-[https://www.scrumalliance.org/members/165434](https://www.scrumalliance.org/members/165434)
-[https://certification.scrumalliance.org/accounts/165434-gary-hoke/certifications/174244-csm](https://certification.scrumalliance.org/accounts/165434-gary-hoke/certifications/174244-csm)
-[https://certification.scrumalliance.org/accounts/165434-gary-hoke/certifications/682809-cspo](https://certification.scrumalliance.org/accounts/165434-gary-hoke/certifications/682809-cspo)
+[http://www.garyhoke.com](http://www.garyhoke.com)<br>
+[https://linktr.ee/garyhoke](https://linktr.ee/garyhoke)<br>
+[https://www.linkedin.com/in/garyhoke/](https://www.linkedin.com/in/garyhoke/)<br>
+[https://x.com/garyhoke](https://x.com/garyhoke)<br>
+[https://github.com/garyhoke/CV/wiki/Gary-Hoke-CV](https://github.com/garyhoke/CV/wiki/Gary-Hoke-CV)<br>
+[https://community.pmi.org/profile/garyhoke](https://community.pmi.org/profile/garyhoke)<br>
+[https://www.scrumalliance.org/members/165434](https://www.scrumalliance.org/members/165434)<br>
+[https://certification.scrumalliance.org/accounts/165434-gary-hoke/certifications/174244-csm](https://certification.scrumalliance.org/accounts/165434-gary-hoke/certifications/174244-csm)<br>
+[https://certification.scrumalliance.org/accounts/165434-gary-hoke/certifications/682809-cspo](https://certification.scrumalliance.org/accounts/165434-gary-hoke/certifications/682809-cspo)<br>
 [https://github.com/garyhoke](https://github.com/garyhoke)
 [https://www.credly.com/users/gary-hoke/badges#credly](https://www.credly.com/users/gary-hoke/badges#credly)
 [https://wellfound.com/p/garyhoke](https://wellfound.com/p/garyhoke)
